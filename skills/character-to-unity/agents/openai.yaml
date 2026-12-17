@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色修复、绑骨与 Unity 试玩"
+  short_description: "从角色白模检查和修复，到骨骼绑定、动作适配与 Unity 实机试玩"
+  default_prompt: "使用 $character-to-unity 检查并修复这个角色模型，适配骨骼与待机、行走、冲刺、跳跃动作，放进 Unity 让我试玩。"
