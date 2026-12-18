@@ -1,12 +1,20 @@
 # gensenabout
 
+## 雪团 · Windbell
+
+[完整资源与还原说明](snow/) · [下载 FBX](https://raw.githubusercontent.com/huangcongqiang/gensenabout/main/snow/models/SnowIdle.fbx) · [下载 GLB](https://raw.githubusercontent.com/huangcongqiang/gensenabout/main/snow/models/Snow-Motion.glb)
+
+![雪团在 Unity 中的待机、行走、冲刺和跳跃](snow/preview.jpg)
+
+完整存档包含原始模型与三视图、修复及眨眼工程、Rigify 绑定与动作、Unity 工程和 Mac 试玩程序。约 241 MiB，按 31 卷存放。进入 [snow 目录](snow/) 查看合并与校验方法。
+
 ## 角色修复、绑骨与 Unity 试玩
 
 [character-to-unity](skills/character-to-unity/SKILL.md) 是一个可在本地运行的 Codex 技能。它会先检查角色模型，已有蒙皮和动作时优先复用。未绑定的对称双足角色可按体型调整关节点，用 Rigify 生成骨架，再适配待机、行走、冲刺和跳跃动作。
 
 ![两种角色的 Unity 播放器实测，依次为待机、行走、冲刺和跳跃](docs/character-to-unity-20261218.jpg)
 
-上排为去除原骨架后重新绑定的人形模型，下排为复用已有动作的白熊。两种角色均通过独立 Mac 播放器自动回放。仓库只包含工具、配套动作数据和示例截图，角色模型与完整游戏工程需自行提供。
+上排为去除原骨架后重新绑定的人形模型，下排为复用已有动作的白熊。两种角色均通过独立 Mac 播放器自动回放。技能压缩包包含工具与动作数据，雪团角色和游戏工程请从上方单独下载。
 
 ### 安装与使用
 
